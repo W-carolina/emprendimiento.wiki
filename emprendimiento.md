@@ -1,0 +1,1 @@
+El emprendimiento es el proceso de diseñar, lanzar y administrar un nuevo negocio, que generalmente comienza como una pequeña empresa o una emergente, ofreciendo a la venta un producto, servicio o proceso.
